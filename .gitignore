@@ -1,0 +1,23 @@
+# Report output and recordings are not published
+reports/REPORT.pdf
+reports/report.html
+*.mp4
+*.mov
+*.webm
+*.mkv
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Agent workspace
+.freebuff/
