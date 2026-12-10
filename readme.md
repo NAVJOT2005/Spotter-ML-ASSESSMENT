@@ -34,7 +34,7 @@ python reports/build_report.py       # reports/REPORT.pdf from reports/REPORT.md
 | `reports/figures/` | Diagnostic plots for the report |
 | `reports/REPORT.pdf` | Written report |
 | `notebooks/01_eda_and_diagnostics.ipynb` | Audit, figures and CV table, cell by cell |
-| `reports/LOOM_SCRIPT.md` | Timed script for the walkthrough |
+
 
 ## Data handling
 
